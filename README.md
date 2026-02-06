@@ -88,6 +88,12 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 │   ├── services/     # Crawler service logic
 │   ├── mongodb.ts    # Database connection
 │   └── utils.ts      # Utility functions
+├── Bruno_Api/
+│   ├── bruno.json    # Bruno API client configuration
+│   ├── get all pages.bru          # Collection for retrieving all pages
+│   ├── Get Top Pages.bru          # Collection for getting top pages by links
+│   ├── Incoming links.bru         # Collection for querying incoming links
+│   └── Outgoing links.bru         # Collection for querying outgoing links
 └── .env              # Environment configuration
 ```
 
