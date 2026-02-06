@@ -1,0 +1,22 @@
+meta {
+  name: Get Top Pages
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/api/links/top
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "n": 12
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

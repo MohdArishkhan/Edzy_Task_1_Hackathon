@@ -1,0 +1,22 @@
+meta {
+  name: Incoming links
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/links/incoming
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "url": "https://www.edzy.ai"
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
