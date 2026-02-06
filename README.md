@@ -1,4 +1,5 @@
-# Edzy Sitemap Crawler
+# Task 1 – Sitemap Crawler
+
 
 A Next.js web application that crawls websites via XML sitemaps, analyzes internal and external links, and provides insights into page relationships and link structure.
 
